@@ -1,1 +1,1 @@
-# Repositório do Código-Fonte da Landing Page
+﻿# Landing-Page-de-divulgação do Sistema Python
