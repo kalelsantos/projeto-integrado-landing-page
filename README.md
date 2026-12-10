@@ -1,10 +1,11 @@
 # Repositório do Código-Fonte da Landing Page
 
-**Repositório dedicado ao código-fonte da aplicação web do Projeto Integrado, desenvolvida apenas com CSS e HTML <br>
+**Repositório dedicado ao código-fonte da aplicação web do Projeto Integrado, desenvolvida apenas com CSS e HTML** <br>
 
 ## Tecnologias Utilizadas
- HTML e CSS <br>
+HTML e CSS <br>
 
 ## Desenvolvimento
-**Autor:** **[Samuel Pretti](https://github.com/samuelpretti)**<br>
-**Responsabilidade:** Desenvolvimento Integral (100%) do código-fonte e estruturação da interface
+**Autor principal:** **[Samuel Pretti](https://github.com/samuelpretti)**<br>
+**Colaboração e ajustes:** [Seu Nome](https://github.com/seu-usuario)<br>
+**Responsabilidade:** Desenvolvimento principal da interface e estruturação do código-fonte, com revisões e correções pontuais.
