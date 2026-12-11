@@ -1,4 +1,4 @@
-# Repositório do Código-Fonte da Landing Page
+# Repositório do Código-Fonte da Landing Page - DEV MASTERS
 
 **Repositório dedicado ao código-fonte da aplicação web do Projeto Integrado, desenvolvida apenas com CSS e HTML** <br>
 
